@@ -1,0 +1,12 @@
+Metric,Result
+Male Customers,468
+Female Customers,445
+Male Average Spending,143641.7917094017
+Female Average Spending,138779.51123595505
+Mean Difference,4862.280473446648
+T-Statistic,0.6209374475668664
+P-Value,0.5347965398224932
+Significance Level,0.05
+95% CI Lower Bound,-10505.78689265012
+95% CI Upper Bound,20230.347839543414
+Decision,Fail to Reject Null Hypothesis
